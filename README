@@ -1,0 +1,17 @@
+# N8NExample
+
+Example integration of **n8n** with **WhatsApp** using **Cloudflare Tunnel** to expose the local service to the internet.  
+Allows receiving messages via Twilio Sandbox and processing them in n8n workflows.
+
+---
+
+## 🚀 Prerequisites
+
+- Docker and Docker Compose installed
+- [Twilio](https://www.twilio.com/) account (for WhatsApp Sandbox)
+- Optional: [Cloudflare](https://dash.cloudflare.com) account (for persistent tunnel)  
+
+---
+
+## 📦 Project Structure
+
