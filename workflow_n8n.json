@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "whatsapp-in",
+        "responseMode": "streaming",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "5f950b07-a681-4da1-bc36-63177adaa19b",
+      "name": "Webhook",
+      "webhookId": "dc08035c-d792-40c7-bdee-07f80719022f",
+      "executeOnce": true
+    }
+  ],
+  "connections": {
+    "Webhook": {
+      "main": [
+        []
+      ]
+    }
+  },
+  "pinData": {},
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "0f50a4ae7177b52eab4ec0a64cadb2e020ca19f5576df46fa38ee0cb62d1779d"
+  }
+}

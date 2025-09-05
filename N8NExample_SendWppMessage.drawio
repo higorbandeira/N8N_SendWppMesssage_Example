@@ -1,0 +1,43 @@
+<mxfile host="65bd71144e">
+    <diagram name="Página-1" id="cXHaFVsIG_TLwG1YXkUc">
+        <mxGraphModel dx="664" dy="487" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="2" value="CloudFlare" style="html=1;verticalLabelPosition=bottom;align=center;labelBackgroundColor=#ffffff;verticalAlign=top;strokeWidth=2;strokeColor=#0080F0;shadow=0;dashed=0;shape=mxgraph.ios7.icons.cloud;" vertex="1" parent="1">
+                    <mxGeometry x="230" y="190" width="300" height="210" as="geometry"/>
+                </mxCell>
+                <mxCell id="jELe_6M6LM_iZcf2c1e2-4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="jELe_6M6LM_iZcf2c1e2-1" target="jELe_6M6LM_iZcf2c1e2-3" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="jELe_6M6LM_iZcf2c1e2-1" value="" style="shape=actor;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="40" y="300" width="40" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="jELe_6M6LM_iZcf2c1e2-2" value="User" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+                    <mxGeometry x="35" y="360" width="50" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="jELe_6M6LM_iZcf2c1e2-6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="jELe_6M6LM_iZcf2c1e2-3" target="jELe_6M6LM_iZcf2c1e2-5" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="jELe_6M6LM_iZcf2c1e2-3" value="Send Message" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/icon-cache1/Social_Media-2937/1_Whatsapp2_colored_svg-1018.svg" parent="1" vertex="1">
+                    <mxGeometry x="150" y="300" width="60" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="jELe_6M6LM_iZcf2c1e2-12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="jELe_6M6LM_iZcf2c1e2-5" target="jELe_6M6LM_iZcf2c1e2-11" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="jELe_6M6LM_iZcf2c1e2-5" value="Twilio" style="image;aspect=fixed;perimeter=ellipsePerimeter;html=1;align=center;shadow=0;dashed=0;fontColor=light-dark(#4277BB,#FFFFFF);labelBackgroundColor=default;fontSize=12;spacingTop=3;image=img/lib/ibm/applications/service_broker.svg;" parent="1" vertex="1">
+                    <mxGeometry x="280" y="300" width="60" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="jELe_6M6LM_iZcf2c1e2-14" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="jELe_6M6LM_iZcf2c1e2-11" target="jELe_6M6LM_iZcf2c1e2-13" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="jELe_6M6LM_iZcf2c1e2-11" value="N8N" style="image;aspect=fixed;perimeter=ellipsePerimeter;html=1;align=center;shadow=0;dashed=0;fontColor=light-dark(#4277BB,#FFFFFF);labelBackgroundColor=default;fontSize=12;spacingTop=3;image=img/lib/ibm/applications/service_broker.svg;" parent="1" vertex="1">
+                    <mxGeometry x="420" y="300" width="60" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="jELe_6M6LM_iZcf2c1e2-13" value="Mensagem recebida" style="whiteSpace=wrap;html=1;verticalAlign=top;fontColor=light-dark(#4277BB,#FFFFFF);labelBackgroundColor=default;shadow=0;dashed=0;spacingTop=3;" parent="1" vertex="1">
+                    <mxGeometry x="560" y="300" width="120" height="60" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
